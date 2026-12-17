@@ -1,0 +1,7 @@
+data/loans/
+data/freddie_sample/
+out/*.duckdb
+out/duckdb_tmp/
+__pycache__/
+.pytest_cache/
+*.duckdb

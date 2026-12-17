@@ -1,0 +1,15 @@
+product_code,product_name,segment,sa_treatment,commitment_type,irb_function,gl_account,gl_account_name
+MTG_OO,Residential mortgage - owner occupied,MORTGAGE,RRE_GENERAL,OTHER_COMMITMENT,RESI_MORTGAGE,140100,Loans - residential mortgages
+MTG_BTL,Residential mortgage - buy to let,MORTGAGE,RRE_IPRE,OTHER_COMMITMENT,RESI_MORTGAGE,140110,Loans - buy-to-let mortgages
+CRE_OO,Commercial real estate - owner occupied,MORTGAGE,CRE_GENERAL,OTHER_COMMITMENT,CORPORATE,140200,Loans - commercial real estate
+CRE_INV,Commercial real estate - investment,MORTGAGE,CRE_IPRE,OTHER_COMMITMENT,CORPORATE,140210,Loans - CRE investment
+CARD,Credit card,RETAIL,RETAIL,UNCOND_CANCELLABLE,QRRE,141100,Loans - credit cards
+OD,Overdraft,RETAIL,RETAIL,UNCOND_CANCELLABLE,QRRE,141200,Loans - overdrafts
+PL,Personal loan,RETAIL,RETAIL,OTHER_COMMITMENT,OTHER_RETAIL,141300,Loans - personal
+AUTO,Auto loan,RETAIL,RETAIL,OTHER_COMMITMENT,OTHER_RETAIL,141400,Loans - auto finance
+SME_LOAN,Small business loan,RETAIL,RETAIL,OTHER_COMMITMENT,OTHER_RETAIL,141500,Loans - small business
+CORP_TERM,Corporate term loan,CORPORATE,CORPORATE,OTHER_COMMITMENT,CORPORATE,142100,Loans - corporate term
+CORP_RCF,Corporate revolving credit facility,CORPORATE,CORPORATE,OTHER_COMMITMENT,CORPORATE,142200,Loans - corporate revolving
+TRADE_LC,Trade letter of credit,CORPORATE,CORPORATE,TRADE_LC,CORPORATE,910100,Contingent - trade letters of credit
+FIN_GTEE,Financial guarantee,CORPORATE,CORPORATE,DIRECT_CREDIT_SUBSTITUTE,CORPORATE,910200,Contingent - financial guarantees
+PERF_BOND,Performance bond,CORPORATE,CORPORATE,TRANSACTION_CONTINGENT,CORPORATE,910300,Contingent - performance bonds

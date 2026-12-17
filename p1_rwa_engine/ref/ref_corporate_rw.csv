@@ -1,0 +1,18 @@
+external_rating,rating_bucket,risk_weight,basel_ref
+AAA,AAA to AA-,0.20,CRE20.42 Table 10
+AA+,AAA to AA-,0.20,CRE20.42 Table 10
+AA,AAA to AA-,0.20,CRE20.42 Table 10
+AA-,AAA to AA-,0.20,CRE20.42 Table 10
+A+,A+ to A-,0.50,CRE20.42 Table 10
+A,A+ to A-,0.50,CRE20.42 Table 10
+A-,A+ to A-,0.50,CRE20.42 Table 10
+BBB+,BBB+ to BBB-,0.75,CRE20.42 Table 10
+BBB,BBB+ to BBB-,0.75,CRE20.42 Table 10
+BBB-,BBB+ to BBB-,0.75,CRE20.42 Table 10
+BB+,BB+ to BB-,1.00,CRE20.42 Table 10
+BB,BB+ to BB-,1.00,CRE20.42 Table 10
+BB-,BB+ to BB-,1.00,CRE20.42 Table 10
+B+,Below BB-,1.50,CRE20.42 Table 10
+B,Below BB-,1.50,CRE20.42 Table 10
+B-,Below BB-,1.50,CRE20.42 Table 10
+CCC,Below BB-,1.50,CRE20.42 Table 10

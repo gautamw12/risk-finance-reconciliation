@@ -1,0 +1,11 @@
+error_type,sub_type,reason,missed,visible_diff_eur
+AMOUNT,div10,"zero balance that month: nothing posted, so nothing to reconcile",1,0.0
+DUPLICATE,double_posting,"zero balance that month: nothing posted, so nothing to reconcile",2,0.0
+FX,stale_rate,"effect within tolerance (unchanged balance, or a small balance at a slightly wrong rate)",187,85.83
+FX,stale_rate,"zero balance that month: nothing posted, so nothing to reconcile",4,0.0
+FX,wrong_currency_rate,"zero balance that month: nothing posted, so nothing to reconcile",1,0.0
+MAPPING,wrong_account,"zero balance that month: nothing posted, so nothing to reconcile",15,0.0
+MAPPING,wrong_entity,"zero balance that month: nothing posted, so nothing to reconcile",8,0.0
+MISSING_IN_GL,omitted,"zero balance that month: nothing posted, so nothing to reconcile",9,0.0
+MISSING_IN_RISK,omitted,"zero balance that month: nothing posted, so nothing to reconcile",13,0.0
+TIMING,stale_balance,"effect within tolerance (unchanged balance, or a small balance at a slightly wrong rate)",47,0.0

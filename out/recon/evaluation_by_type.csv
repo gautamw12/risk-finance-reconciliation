@@ -1,0 +1,16 @@
+error_type,sub_type,planted,detected,detection_pct,classified_correctly_pct
+AMOUNT,div10,279,278.0,99.64,100.0
+AMOUNT,transposition,290,290.0,100.0,100.0
+AMOUNT,x10,295,295.0,100.0,100.0
+DUPLICATE,double_posting,719,717.0,99.72,100.0
+FX,batch_stale_rate,6501,6501.0,100.0,99.86
+FX,stale_rate,2832,2641.0,93.26,99.92
+FX,wrong_currency_rate,744,743.0,99.87,100.0
+MAPPING,batch_wrong_account,1007,1007.0,100.0,99.3
+MAPPING,wrong_account,5481,5466.0,99.73,99.98
+MAPPING,wrong_entity,1492,1484.0,99.46,100.0
+MISSING_IN_GL,omitted,5226,5217.0,99.83,99.42
+MISSING_IN_RISK,omitted,3396,3383.0,99.62,100.0
+SIGN,sign_flip,200,200.0,100.0,100.0
+TIMING,late_booking,1000,1000.0,100.0,100.0
+TIMING,stale_balance,3000,2953.0,98.43,99.32

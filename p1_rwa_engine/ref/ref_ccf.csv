@@ -1,0 +1,6 @@
+commitment_type,ccf,basel_ref,description
+DIRECT_CREDIT_SUBSTITUTE,1.00,CRE20.95,Direct credit substitutes including financial guarantees
+TRANSACTION_CONTINGENT,0.50,CRE20.97,Transaction-related contingent items such as performance bonds
+OTHER_COMMITMENT,0.40,CRE20.98,Commitments regardless of maturity unless a lower CCF applies
+TRADE_LC,0.20,CRE20.99,Short-term self-liquidating trade letters of credit
+UNCOND_CANCELLABLE,0.10,CRE20.100,Commitments unconditionally cancellable without prior notice

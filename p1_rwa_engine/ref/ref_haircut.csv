@@ -1,0 +1,5 @@
+fin_collateral_type,haircut_10d,basel_ref,description
+CASH,0.000,CRE22.49,Cash in the same currency
+GOVT_BOND_1Y,0.005,CRE22.49,Sovereign debt AAA to AA- with residual maturity up to 1 year
+EQUITY_MAIN_INDEX,0.200,CRE22.49,Main index equities and gold
+EQUITY_OTHER,0.300,CRE22.49,Other equities listed on a recognised exchange

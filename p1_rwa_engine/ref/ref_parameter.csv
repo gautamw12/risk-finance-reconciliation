@@ -1,0 +1,24 @@
+parameter,value,basel_ref,description
+RETAIL_MAX_AGG_EXPOSURE_EUR,1000000,CRE20.65(3),Maximum aggregated retail exposure to one counterparty
+RETAIL_GRANULARITY_LIMIT,0.002,CRE20.65(4),No counterparty above 0.2% of the regulatory retail portfolio
+RW_RETAIL_REGULATORY,0.75,CRE20.66,Regulatory retail (non-transactors)
+RW_RETAIL_TRANSACTOR,0.45,CRE20.66,Regulatory retail transactors
+RW_RETAIL_OTHER,1.00,CRE20.67,Other retail
+SME_SALES_THRESHOLD_EUR,50000000,CRE20.47,Corporate SME annual sales threshold
+RW_CORPORATE_SME,0.85,CRE20.47,Unrated corporate SME
+RW_CORPORATE_UNRATED,1.00,CRE20.43,Unrated corporate
+FX_MISMATCH_MULTIPLIER,1.5,CRE20.93,Multiplier for unhedged retail and residential exposures
+FX_MISMATCH_RW_CAP,1.5,CRE20.93,Cap on risk weight after the multiplier
+DEFAULT_DPD_THRESHOLD,90,CRE20.104,Days past due beyond which an exposure is defaulted
+DEFAULT_PROVISION_THRESHOLD,0.20,CRE20.106,Specific provision coverage that lowers the defaulted risk weight
+RW_DEFAULT_LOW_PROVISION,1.50,CRE20.106,Defaulted with provisions below 20% of outstanding
+RW_DEFAULT_HIGH_PROVISION,1.00,CRE20.106,Defaulted with provisions of 20% or more
+RW_DEFAULT_RRE_GENERAL,1.00,CRE20.107,Defaulted residential real estate not dependent on property cash flows
+RW_RRE_GENERAL_NO_VALUATION,0.75,CRE20.89,Fallback when no valid property value: counterparty risk weight for an individual
+RW_IPRE_NO_VALUATION,1.50,CRE20.89,Fallback when no valid property value for income-producing real estate
+CRE_GENERAL_LTV_THRESHOLD,0.60,CRE20.85,LTV threshold for general commercial real estate
+CRE_GENERAL_RW_CAP,0.60,CRE20.85,Risk weight cap for general CRE at or below the LTV threshold
+HAIRCUT_FX,0.08,CRE22.52,Currency mismatch haircut on collateral (10-day)
+HAIRCUT_HOLDING_SCALAR,1.41421356,CRE22.57-59,Square-root-of-time scaling from 10 to 20 business days for secured lending
+OUTPUT_FLOOR_FULLY_LOADED,0.725,RBC20.4,Fully loaded output floor
+OUTPUT_FLOOR_TRANSITIONAL_CAP,0.25,RBC90.2,National-discretion cap on the floor add-on during phase-in

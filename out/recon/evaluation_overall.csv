@@ -1,0 +1,2 @@
+risk_records,ledger_records,records_reconciled,planted_error_instances,detected,detection_pct,classified_correctly_pct,visible_difference_missed_eur,breaks_reported,false_positives,precision_pct
+14678221,14580803,29259024,32462,32175.0,99.12,99.79,85.83,32145,0,100.0
